@@ -1,7 +1,6 @@
-// Theme handling for Amal's site (converted from crawl.gg).
+// Theme handling for Amal's site.
 //
-// Original stack pieces replaced here:
-//   - next-themes (attribute="class", system default) -> theme sync below
+// Follows the OS colour scheme unless a theme is saved.
 //
 // No framework, no build step.
 
@@ -10,7 +9,7 @@
 
   /* ------------------------------------------------------------------ */
   /* Theme: follow the OS setting unless the visitor saved a choice     */
-  /* in localStorage under "theme" ("light" | "dark"), like next-themes */
+  /* in localStorage under "theme" ("light" | "dark") */
   /* ------------------------------------------------------------------ */
 
   var media = window.matchMedia("(prefers-color-scheme: dark)");
