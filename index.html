@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amal</title>
+  <meta name="description" content="Hey, I'm Amal!" />
+  <meta name="application-name" content="Amal" />
+  <meta name="apple-mobile-web-app-title" content="Amal" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f5" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171717" />
+  <meta name="msapplication-TileColor" content="#171717" />
+  <meta property="og:site_name" content="Amal" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amal" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@1nonlyamal" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Apply the saved/system theme before first paint (replaces next-themes). -->
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("theme");
+        if (theme === "dark" || (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) { /* localStorage unavailable: fall back to light */ }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=JetBrains+Mono&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <main>
+        <section>
+          <h1>Hey, I'm <span class="accent">Amal</span>!</h1>
+          <h2>Tool &amp; Die Engineering Student</h2>
+        </section>
+      </main>
+
+      <footer>
+        <nav class="socials" aria-label="Social links">
+          <a aria-label="Email" title="Email" href="mailto:fentanylkunju@gmail.com" rel="external noopener noreferrer" target="_blank">
+            <!-- Lucide "send" icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+          </a>
+          <a aria-label="GitHub" title="GitHub" href="https://github.com/4mlsx" rel="external noopener noreferrer" target="_blank">
+            <img src="https://cdn.simpleicons.org/github/171717" alt="" width="24" height="24" aria-hidden="true" />
+          </a>
+          <a aria-label="Twitter" title="Twitter" href="https://twitter.com/1nonlyamal" rel="external noopener noreferrer" target="_blank">
+            <img src="https://cdn.simpleicons.org/x/171717" alt="" width="24" height="24" aria-hidden="true" />
+          </a>
+          <a aria-label="Instagram" title="Instagram" href="https://www.instagram.com/amvlc" rel="external noopener noreferrer" target="_blank">
+            <img src="https://cdn.simpleicons.org/instagram/171717" alt="" width="24" height="24" aria-hidden="true" />
+          </a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
