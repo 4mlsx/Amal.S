@@ -5,7 +5,7 @@ Plain HTML/CSS/JS personal page, customized from a vanilla conversion of
 No framework, no build step — open `index.html` or host the folder anywhere static.
 
 - Name/title: Amal
-- Subtitle: Tool & Die Engineering Student
+- Subtitle: I write code.
 - Links: email, GitHub ([4mlsx](https://github.com/4mlsx)),
   Twitter ([@1nonlyamal](https://twitter.com/1nonlyamal)),
   Instagram ([@amvlc](https://www.instagram.com/amvlc))
